@@ -1,9 +1,6 @@
 name: Natural Contribution Graph
 
 on:
-  schedule:
-    - cron: '5 15 * * *'
-      timezone: 'Asia/Kolkata'
   workflow_dispatch:
 
 permissions:
